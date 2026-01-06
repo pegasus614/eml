@@ -1,0 +1,36 @@
+*{
+    margin: opx;
+    padding: 0px;
+}
+body{
+    background-color: rgb(236, 215, 215);
+    margin: 0px;
+    padding: 0px;
+}
+#nav{
+    width: 70%vh;
+    height: 70px;
+    background-color: rgb(118, 238, 238);
+    color: black;
+    text-align: center;
+    line-height: 40px;
+    font-family: monospace;
+    padding-left: 20px;
+    padding-top: 10px;
+    padding-right: 20px;
+    margin-bottom: -30px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+button{
+    float: right;
+    width: 50px;
+    height: 30px;
+    background-color: aqua;
+    border-color: rgb(243, 10, 10);
+    color: black;
+    border-radius: 5px;
+    margin-top: -50px;
+}

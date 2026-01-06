@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EMI Records — Showcase</title>
+
+  <!-- Font + Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../css/aos.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- MENU BAR -->
+  <nav class="menu-bar">
+    <!-- HAMBURGER BUTTON -->
+    <button class="menu-toggle" id="menuToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul id="menuLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#past">Past</a></li>
+      <li><a href="#artists">Artists</a></li>
+      <li><a href="#player">Player</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="hero__inner">
+      <h2 class="fade"  style="margin-top: 90px; margin-left: 30px;">Welcome to EMI Records</h2>
+      <p class="fade delay"><i class="fa-solid fa-music"></i> </p>
+      <div class="hero__cta fade delay-2" style="margin-top: 60px;">
+        <a href="#artists" class="btn"><i class="fa-solid fa-star"></i> Meet Artists</a>
+  
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section section--narrow animate">
+    <h2>About EMI Records</h2>
+    <p class="lead">
+      EMI Records is a major British record label with roots in the early 20th century and is now owned by Universal Music Group (UMG). 
+      The label was revived by Universal in 2013 as the successor to Virgin EMI and currently operates as a key part of UMG's operations.
+    </p>
+  </section>
+
+  <!-- PAST ACHIEVEMENTS -->
+  <section id="past" class="section animate">
+    <h2>Past Achievements</h2>
+    <div class="grid cards">
+      <article class="card">
+        <i class="fa-solid fa-compact-disc card__icon"></i>
+        <h3>Discovered Legends</h3>
+        <p>Launched artists who shaped music history.</p>
+      </article>
+      <article class="card">
+        <i class="fa-solid fa-globe card__icon"></i>
+        <h3>Global Reach</h3>
+        <p>Distributed music worldwide across decades and cultures.</p>
+      </article>
+      <article class="card">
+        <i class="fa-solid fa-culture card__icon"></i>
+        <h3>Shaping Culture</h3>
+        <p>Defined moments in history through timeless music.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ARTISTS -->
+  <section id="artists" class="section animate">
+    <h2>Artist Spotlight</h2>
+    <div class="grid artists">
+      <article class="artist">
+        <img src="../image/image 1.webp" alt="Artist 1">
+        <div class="artist__info">
+          <h3>The Iconic Voice</h3>
+          <p class="artist__quote">"EMI helped me find my sound and audience."</p>
+          <p class="meta">Rock • Signed: 1962</p>
+        </div>
+      </article>
+
+      <article class="artist">
+        <img src="../image/image 2.jpg" alt="Artist 2">
+        <div class="artist__info">
+          <h3>The Groundbreaker</h3>
+          <p class="artist__quote">"Creative freedom and global reach — that's EMI."</p>
+          <p class="meta">Pop • Signed: 1970</p>
+        </div>
+      </article>
+
+      <article class="artist">
+        <img src="../image/image 3.jpg" alt="Artist 3">
+        <div class="artist__info">
+          <h3>The Newcomer</h3>
+          <p class="artist__quote">"They believed in my vision when no one else did."</p>
+          <p class="meta">Indie • Signed: 2023</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- MUSIC PLAYER -->
+  <section id="player" class="section section--compact animate">
+    <h2>Music Player</h2>
+    <div class="player" id="musicPlayer1">
+      <div class="player__meta">
+        <img src="../image/t3.jpg" alt="EP cover">
+        <div>
+          <h3 id="track-title">Taylor Swift</h3>
+          <p id="track-artist">dance-pop-music-242181</p>
+        </div>
+      </div>
+      <audio id="audio" src="/music/swift-dance-pop-music-242181.mp3" controls></audio>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="section animate">
+    <h2>Timeline</h2>
+    <div class="timeline">
+      <div class="timeline__item">
+        <time>1962</time>
+        <p>The Beatles first records released — EMI plays a central role.</p>
+      </div>
+      <div class="timeline__item">
+        <time>1973</time>
+        <p>EMI expands its global reach with major international signings.</p>
+      </div>
+      <div class="timeline__item">
+        <time>1990s</time>
+        <p>Era of iconic albums and crossover hits.</p>
+      </div>
+      <div class="timeline__item">
+        <time>2012</time>
+        <p>EMI becomes part of Universal Music Group — new chapter begins.</p>
+      </div>
+      <div class="timeline__item">
+        <time>2023+</time>
+        <p>Investing in technology, streaming, and new global talent.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section animate">
+    <h2>Gallery</h2>
+    <div class="gallery grid">
+      <img class="gallery__img" id="lbImg1" src="../image/t1.jpg" alt="Album 1">
+      <img class="gallery__img" id="lbImg2" src="../image/t3.jpg" alt="Album 2">
+      <img class="gallery__img" id="lbImg3" src="../image/t4.jpg" alt="Concert">
+      <img class="gallery__img" id="lbImg4" src="../image/t5.jpg" alt="Studio">
+      <img class="gallery__img" id="lbImg5" src="../image/t6.jpg" alt="Archive">
+      <img class="gallery__img" id="lbImg6" src="../image/t7.jpg" alt="Vinyl">
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="section section--narrow animate">
+    <h2>Join Our Newsletter</h2>
+    <form id="newsletterForm" class="newsletter">
+      <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+      <button type="submit" class="btn">Subscribe</button>
+    </form>
+    <p id="newsletterMsg" class="muted"></p>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="banner" data-aos="fade-up" data-aos-duration="1200">
+    <h2>Contact Me</h2>
+    <p>
+      <i class="fa-solid fa-envelope"></i> emmanuelodeh5555@gmail.com<br/>
+      <i class="fas fa-phone"></i> +234 8119661072
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>© 2025 EMI Records</div>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lbClose" class="lightbox__close"><i class="fa-solid fa-xmark"></i></button>
+    <img id="lbImg" alt="expanded">
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
